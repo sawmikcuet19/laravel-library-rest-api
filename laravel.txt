@@ -1,0 +1,56 @@
+for migration:
+>php artisan migrate
+>php artisan migrate:fresh    #just for refresh and run
+
+make a model name eg. Author:
+>php artisan make:model Author -mf
+
+make controller for Author:
+>php artisan make:controller AuthorController --api
+
+install api:
+>php artisan install:api
+
+req
+>php artisan make:request StoreAuthorRequest
+
+resourse
+>php artisan make:resource AuthorResource
+
+make controller for Book:
+>php artisan make:controller BookController --api
+
+req
+>php artisan make:request StoreBookRequest
+
+resourse
+>php artisan make:resource BookResource
+
+seed
+>php artisan db:seed
+
+make controller for member
+>php artisan make:controller MemberController --api
+
+req
+>php artisan make:request StoreMemberRequest
+
+
+resourse
+>php artisan make:resource MemberResource
+
+make controller for borrowings
+>php artisan make:controller BorrowingController --api
+
+resourse
+>php artisan make:resource BorrowingResource
+
+
+req
+>php artisan make:request StoreBorrowingRequest
+
+AuthController
+>php artisan make:controller AuthController
+
+resourse
+>php artisan make:resource UserResource
